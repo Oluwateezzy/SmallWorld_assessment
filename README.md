@@ -1,10 +1,14 @@
-# Question 8 - Django Management Command (audit_stale_rewards)
+# Assessment - Django Management Command and Theory Solutions
 
-This repository contains the implementation for Question 8 of the assessment: a custom Django management command named `audit_stale_rewards`.
+This repository contains the practical solution for Question 8 (Django management command `audit_stale_rewards`) as well as references to the theoretical and written answers for Questions 1 through 7.
 
-## Overview
+## Theory & Written Answers
 
-The `audit_stale_rewards` command audits rewards that were claimed more than 7 days ago and performs the following:
+The written responses and explanations for the theoretical assessment questions (Questions 1 through 7) are located in the `theory/` directory.
+
+## Question 8 Overview (audit_stale_rewards)
+
+The `audit_stale_rewards` management command audits rewards that were claimed more than 7 days ago and performs the following:
 1. Queries all `Reward` records where `status='claimed'` and `claimed_at` is older than 7 days.
 2. Prints a summary count of stale rewards, broken down by `reward_type`.
 3. Accepts a `--fix` flag to mark stale rewards as `expired` and set the `expires_at` timestamp.
